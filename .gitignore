@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Secrets (never commit these)
+*.pem
+*.key
+.env
+credentials
+*.csv
+
+# Terraform (for later projects)
+.terraform/
+*.tfstate
+*.tfstate.backup
